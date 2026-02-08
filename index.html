@@ -1,63 +1,38 @@
-<!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Thomas School</title>
+    <title>Enhanced Index</title>
     <style>
-        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; }
-        header { background-color: #007bff; color: white; text-align: center; padding: 20px; }
-        nav { background-color: #333; color: white; padding: 10px; text-align: center; }
-        nav a { color: white; margin: 0 15px; text-decoration: none; }
-        section { padding: 20px; max-width: 800px; margin: 0 auto; }
-        .notice, .job { background: white; margin: 10px 0; padding: 15px; border-radius: 5px; box-shadow: 0 0 5px rgba(0,0,0,0.1); }
-        footer { text-align: center; padding: 10px; background-color: #333; color: white; }
+        body { font-family: Arial, sans-serif; }
+        .animated { animation: fadeIn 2s; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
     </style>
+    <script>
+        function showAlert() {
+            alert('Welcome to our enhanced page!');
+        }
+        window.onload = function() {
+            setTimeout(showAlert, 2000);
+        };
+    </script>
 </head>
-<body>
-    <header>
-        <h1>Welcome to Thomas School</h1>
-        <p>Excellence in Education</p>
-    </header>
-    <nav>
-        <a href="#notices">Notices</a>
-        <a href="#jobs">Job Vacancies</a>
-        <a href="#contact">Contact</a>
-    </nav>
-    <section id="notices">
-        <h2>School Notices</h2>
-        <div class="notice">
-            <h3>Parent-Teacher Meeting</h3>
-            <p>Date: October 15, 2023</p>
-            <p>Join us for an important meeting to discuss student progress.</p>
-        </div>
-        <div class="notice">
-            <h3>School Holiday</h3>
-            <p>Date: November 10-12, 2023</p>
-            <p>School will be closed for the national holiday.</p>
-        </div>
-        <!-- Add more notices here -->
+<body class='animated'>
+    <h1>Welcome to the Enhanced Index Page</h1>
+    <section>
+        <h2>Notices</h2>
+        <ul>
+            <li>Notice 1: We're hiring!</li>
+            <li>Notice 2: Maintenance will occur on weekends.</li>
+        </ul>
     </section>
-    <section id="jobs">
-        <h2>Job Vacancies</h2>
-        <div class="job">
-            <h3>Mathematics Teacher</h3>
-            <p>Requirements: Bachelor's in Math, 2+ years experience.</p>
-            <p>Apply by emailing hr@thomasschool.com</p>
-        </div>
-        <div class="job">
-            <h3>Administrative Assistant</h3>
-            <p>Requirements: High school diploma, office skills.</p>
-            <p>Apply by emailing hr@thomasschool.com</p>
-        </div>
-        <!-- Add more jobs here -->
-    </section>
-    <section id="contact">
-        <h2>Contact Us</h2>
-        <p>Email: info@thomasschool.com | Phone: (123) 456-7890</p>
+    <section>
+        <h2>Jobs</h2>
+        <ul>
+            <li>Job 1: Frontend Developer</li>
+            <li>Job 2: Backend Developer</li>
+        </ul>
     </section>
     <footer>
-        <p>&copy; 2023 Thomas School. All rights reserved.</p>
+        <p>&copy; 2026 Your Company</p>
     </footer>
 </body>
 </html>
